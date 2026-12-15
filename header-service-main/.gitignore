@@ -1,0 +1,11 @@
+node_modules/
+
+.env
+.env.*
+!.env.example
+
+*.log
+*.tsbuildinfo
+
+/public/header-client.js
+/public/header-client.css

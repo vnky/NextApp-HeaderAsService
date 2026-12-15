@@ -1,0 +1,15 @@
+.header-container {
+  padding: 20px;
+  background: #e5e7eb;
+  border: 1px solid #ccc;
+}
+
+.header-container h1 {
+  font-size: 24px;
+  color: #222;
+}
+
+.header-container button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
